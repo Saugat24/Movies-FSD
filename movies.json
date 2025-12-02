@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "title": "John Wick",
+      "year": 2002,
+      "genre": "Action",
+      "id": "f67b"
+    },
+    {
+      "id": "cd0d",
+      "title": "Avengers",
+      "genre": "Action",
+      "year": 2010
+    },
+    {
+      "title": "Pineapple Express",
+      "year": 2008,
+      "genre": "Comedy",
+      "id": "b759"
+    }
+  ]
+}
